@@ -1,0 +1,4 @@
+test,passed,detail
+Haversine identical point,True,
+Haversine symmetric,True,
+Project output folders exist,True,

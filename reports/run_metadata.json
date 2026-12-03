@@ -1,0 +1,90 @@
+{
+  "project": "MarineGuard",
+  "notebook_run_utc": "2026-11-30T06:16:51.720714+00:00",
+  "python_version": "3.10.11 (tags/v3.10.11:7d4cc5a, Apr  5 2023, 00:38:17) [MSC v.1929 64 bit (AMD64)]",
+  "platform": "Windows-10-10.0.26300-SP0",
+  "random_seed": 42,
+  "raw_inventory_file_count": 5567,
+  "datasets_detected": {
+    "ais": [
+      "data\\raw\\ais\\ais_50000.csv",
+      "data\\raw\\ais\\ais_data.csv",
+      "data\\raw\\ais\\processed_AIS_dataset.csv"
+    ],
+    "piracy": [
+      "data\\raw\\piracy\\pirate_attacks.csv"
+    ],
+    "gfw": [
+      "data\\raw\\fishing\\fishing-hours-global-2026-07-24.csv"
+    ],
+    "weather": [
+      "data\\raw\\weather\\weather_50000.csv"
+    ],
+    "ocean": [
+      "data\\raw\\ocean\\ocean_50000.csv"
+    ],
+    "ports": [
+      "data\\raw\\ports\\ports.csv"
+    ],
+    "eez": [
+      "data\\raw\\eez\\eez.geojson"
+    ],
+    "country": [
+      "data\\raw\\piracy\\country_codes.csv",
+      "data\\raw\\piracy\\country_indicators.csv"
+    ],
+    "ml_ready": []
+  },
+  "provenance_registry": {
+    "ais": {
+      "status": "unknown",
+      "source": "not yet verified",
+      "license": "not yet verified"
+    },
+    "piracy": {
+      "status": "unknown",
+      "source": "not yet verified",
+      "license": "not yet verified"
+    },
+    "gfw": {
+      "status": "unknown",
+      "source": "not yet verified",
+      "license": "not yet verified"
+    },
+    "weather": {
+      "status": "unknown",
+      "source": "not yet verified",
+      "license": "not yet verified"
+    },
+    "ocean": {
+      "status": "unknown",
+      "source": "not yet verified",
+      "license": "not yet verified"
+    },
+    "satellite": {
+      "status": "synthetic_or_unverified",
+      "source": "verify dataset",
+      "license": "verify dataset"
+    }
+  },
+  "exported_tables": {
+    "validated_piracy_incidents": {
+      "path": "d:\\semester5\\MarineGuard\\data\\parquet\\validated_piracy_incidents.parquet",
+      "rows": 7511,
+      "columns": 20
+    },
+    "historical_hotspot_counts": {
+      "path": "d:\\semester5\\MarineGuard\\data\\parquet\\historical_hotspot_counts.parquet",
+      "rows": 1652,
+      "columns": 3
+    }
+  },
+  "supervised_target": null,
+  "supervised_target_provenance": "unknown",
+  "notes": [
+    "Inventory does not mean every file was parsed or used.",
+    "Anomaly flags do not prove criminal activity.",
+    "Synthetic data and rule-generated labels must be disclosed.",
+    "No YOLO metric is reported without real held-out predictions."
+  ]
+}

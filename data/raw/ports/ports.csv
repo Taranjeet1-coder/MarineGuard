@@ -1,0 +1,17 @@
+Port_ID,Port_Name,Latitude,Longitude,Country,Port_Type,Port_Category,Annual_Cargo_Tonnes,Annual_Vessel_Calls,Region
+PORT-001,Mumbai Port,18.95,72.85,India,Major,Bulk,14834753,4304,Indian Maritime Region
+PORT-002,Jawaharlal Nehru Port,18.95,72.95,India,Major,Bulk,49488859,116,Indian Maritime Region
+PORT-003,Chennai Port,13.08,80.28,India,Major,Container,56255342,3006,Indian Maritime Region
+PORT-004,Kolkata Port,22.57,88.36,India,Major,Mixed,22902491,509,Indian Maritime Region
+PORT-005,Kochi Port,9.96,76.26,India,Major,Bulk,4995293,4948,Indian Maritime Region
+PORT-006,Vizag Port,17.68,83.21,India,Major,Container,84690898,1791,Indian Maritime Region
+PORT-007,Paradip Port,20.32,86.61,India,Major,Oil,31272041,4998,Indian Maritime Region
+PORT-008,Kandla Port,22.98,70.22,India,Major,Bulk,17210270,1924,Indian Maritime Region
+PORT-009,Mundra Port,22.75,69.72,India,Major,Mixed,1541380,2545,Indian Maritime Region
+PORT-010,Tuticorin Port,8.76,78.13,India,Major,Oil,58406809,2812,Indian Maritime Region
+PORT-011,Singapore Port,1.29,103.85,International,Major,Mixed,58139745,3978,Indian Maritime Region
+PORT-012,Jebel Ali Port,25.01,55.06,International,Major,Container,19717295,1822,Indian Maritime Region
+PORT-013,Colombo Port,6.93,79.85,International,Major,Oil,17279945,285,Indian Maritime Region
+PORT-014,Chittagong Port,22.33,91.83,International,Major,Container,1621285,591,Indian Maritime Region
+PORT-015,Yangon Port,16.87,96.2,International,Major,Mixed,32384720,616,Indian Maritime Region
+PORT-016,Karachi Port,24.79,66.99,International,Major,Mixed,81897749,654,Indian Maritime Region

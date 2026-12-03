@@ -1,0 +1,29 @@
+# MarineGuard - AI-Powered Multimodal Maritime Intelligence System
+# Requirements & Dependencies
+
+# Core Scientific & Data Processing
+numpy>=1.24.0
+pandas>=2.0.0
+scipy>=1.10.0
+pyarrow>=14.0.0
+
+# Embedded OLAP Database & Geospatial
+duckdb>=0.10.0
+shapely>=2.0.0
+folium>=0.16.0
+
+# Machine Learning & Tabular Models
+scikit-learn>=1.3.0
+xgboost>=2.0.0
+lightgbm>=4.0.0
+
+# Deep Learning & Computer Vision
+torch>=2.0.0
+torchvision>=0.15.0
+opencv-python>=4.8.0
+pillow>=10.0.0
+
+# Visualization & Synthetic Generation
+matplotlib>=3.7.0
+seaborn>=0.12.0
+faker>=20.0.0

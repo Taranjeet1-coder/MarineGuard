@@ -1,0 +1,9 @@
+Dataset,Rows,Columns,Duplicate_Rows,Duplicate_Pct,Memory_MB,Cols_With_Missing,Max_Missing_Col,Max_Missing_Pct
+Piracy Incidents,7511,16,20,0.27,5.65,9,time,84.7
+Country Governance Indicators,5899,11,0,0.0,0.79,10,corruption_index,42.75
+AIS Trajectories (50k sample),50000,28,12,0.02,26.13,3,IMO,51.71
+GFW Vessel Registry,109643,9,0,0.0,60.8,1,name,0.0
+Weather Dynamics,50000,12,0,0.0,13.42,0,None,0.0
+Oceanographic Physics,50000,12,0,0.0,10.77,0,None,0.0
+ML Ready Dataset,50000,17,0,0.0,14.77,0,None,0.0
+Ports Infrastructure,16,10,0,0.0,0.01,0,None,0.0

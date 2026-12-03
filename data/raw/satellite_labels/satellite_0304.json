@@ -1,0 +1,62 @@
+{
+  "image_id": "satellite_0304",
+  "image_path": "data/raw/satellite_images/satellite_0304.png",
+  "vessels": [
+    {
+      "vessel_id": "vessel_304_0",
+      "bbox": [
+        94,
+        153,
+        110,
+        158
+      ],
+      "class": "vessel",
+      "confidence": 0.87
+    },
+    {
+      "vessel_id": "vessel_304_1",
+      "bbox": [
+        153,
+        112,
+        164,
+        117
+      ],
+      "class": "vessel",
+      "confidence": 0.85
+    },
+    {
+      "vessel_id": "vessel_304_2",
+      "bbox": [
+        119,
+        207,
+        133,
+        213
+      ],
+      "class": "vessel",
+      "confidence": 0.81
+    },
+    {
+      "vessel_id": "vessel_304_3",
+      "bbox": [
+        42,
+        97,
+        62,
+        103
+      ],
+      "class": "vessel",
+      "confidence": 0.77
+    },
+    {
+      "vessel_id": "vessel_304_4",
+      "bbox": [
+        140,
+        27,
+        156,
+        30
+      ],
+      "class": "vessel",
+      "confidence": 0.84
+    }
+  ],
+  "num_vessels": 5
+}

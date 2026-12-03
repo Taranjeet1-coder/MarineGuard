@@ -1,0 +1,51 @@
+{
+  "panel_regression_features": [
+    "gfw_total_hours",
+    "gfw_fishing_hours",
+    "gfw_mmsi_sum",
+    "gfw_unique_flags",
+    "grid_lat",
+    "grid_lon",
+    "median_shore_km",
+    "dist_nearest_port_km",
+    "lag_1y",
+    "lag_2y",
+    "roll_3y",
+    "roll_5y",
+    "corruption_index",
+    "GDP",
+    "total_military",
+    "unemployment_rate"
+  ],
+  "panel_target": "incidents",
+  "piracy_classification_features": [
+    "latitude",
+    "longitude",
+    "shore_distance",
+    "month",
+    "hour_missing",
+    "hour_sin",
+    "hour_cos",
+    "is_night_known",
+    "is_anchored_berthed",
+    "is_steaming",
+    "past_all_25km",
+    "past_all_50km",
+    "past_1y_50km",
+    "corruption_index",
+    "GDP",
+    "total_military",
+    "unemployment_rate"
+  ],
+  "piracy_target": "is_severe_boarding",
+  "lstm_features": [
+    "d_lat",
+    "d_lon",
+    "SOG",
+    "sin_cog",
+    "cos_cog"
+  ],
+  "lstm_seq_len": 20,
+  "cv_architecture": "LeanYOLO32",
+  "seed": 42
+}

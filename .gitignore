@@ -1,0 +1,13 @@
+# Python & Jupyter cache
+__pycache__/
+*.py[cod]
+*$py.class
+.ipynb_checkpoints/
+.env
+
+# Large raw archives exceeding GitHub 100 MB / repo size limits
+# (Pre-aggregated DuckDB & Parquet tables are included in database/ and data/parquet/)
+data/raw/ais/ais-transit-count-2025.tif
+data/raw/ais/processed_AIS_dataset.csv
+data/raw/gfw_daily/
+data/raw/gfw_monthly/

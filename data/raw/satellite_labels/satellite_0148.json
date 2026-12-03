@@ -1,0 +1,29 @@
+{
+  "image_id": "satellite_0148",
+  "image_path": "data/raw/satellite_images/satellite_0148.png",
+  "vessels": [
+    {
+      "vessel_id": "vessel_148_0",
+      "bbox": [
+        226,
+        77,
+        242,
+        83
+      ],
+      "class": "vessel",
+      "confidence": 0.72
+    },
+    {
+      "vessel_id": "vessel_148_1",
+      "bbox": [
+        51,
+        141,
+        62,
+        145
+      ],
+      "class": "vessel",
+      "confidence": 0.93
+    }
+  ],
+  "num_vessels": 2
+}
